@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this material, please cite the article and this archive."
 title: "Quantifier-guided closeness: supporting material (code, exact certificates, Lean proofs and result summaries)"
 type: software
+version: 1.0.0
+doi: 10.5281/zenodo.25518103
 authors:
   - family-names: Davidsen
     given-names: S. A.

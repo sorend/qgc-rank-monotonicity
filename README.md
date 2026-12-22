@@ -84,5 +84,5 @@ are described in `experiments/README.md`, together with the commands of every ru
 
 ## Citation
 
-Please cite the article and this archive; see `CITATION.cff`. When the archive has a Zenodo
-DOI, it will be added here.
+Please cite the article and this archive; see `CITATION.cff`. The archive is on Zenodo:
+[doi:10.5281/zenodo.25518103](https://doi.org/10.5281/zenodo.25518103) (version 1.0.0).
