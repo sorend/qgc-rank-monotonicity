@@ -1,0 +1,3568 @@
+{
+ "anomalies": [],
+ "dedup": "none needed: nauty emits one representative per isomorphism class; one unit per (class, n, shard, setting); duplicates are an error",
+ "graph_counts_by_n": {
+  "2": {
+   "expected_known": 3,
+   "matches_known_class_size": true,
+   "observed": 3
+  },
+  "3": {
+   "expected_known": 16,
+   "matches_known_class_size": true,
+   "observed": 16
+  },
+  "4": {
+   "expected_known": 218,
+   "matches_known_class_size": true,
+   "observed": 218
+  },
+  "5": {
+   "expected_known": 9608,
+   "matches_known_class_size": true,
+   "observed": 9608
+  }
+ },
+ "linear_control": {
+  "graphs": 39380,
+  "separated_free": 0,
+  "separated_nonnegative": 0,
+  "settings": [
+   "Q=power:1;g=exp:1/4",
+   "Q=power:1;g=exp:1/2",
+   "Q=power:1;g=exp:3/4",
+   "Q=power:1;g=harmonic"
+  ]
+ },
+ "per_setting": {
+  "Q=most:3/10:4/5;g=exp:1/2": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:1/2",
+    "family": "most",
+    "p": null,
+    "p_str": null,
+    "quantifier": "most:3/10:4/5",
+    "setting_id": "Q=most:3/10:4/5;g=exp:1/2",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8559,
+    "distinct_systems": 1238,
+    "solver_calls": 1292,
+    "trivial_systems": 48
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=most:3/10:4/5;g=exp:1/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:1/4",
+    "family": "most",
+    "p": null,
+    "p_str": null,
+    "quantifier": "most:3/10:4/5",
+    "setting_id": "Q=most:3/10:4/5;g=exp:1/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8574,
+    "distinct_systems": 1223,
+    "solver_calls": 1268,
+    "trivial_systems": 48
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=most:3/10:4/5;g=exp:3/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:3/4",
+    "family": "most",
+    "p": null,
+    "p_str": null,
+    "quantifier": "most:3/10:4/5",
+    "setting_id": "Q=most:3/10:4/5;g=exp:3/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8553,
+    "distinct_systems": 1244,
+    "solver_calls": 1314,
+    "trivial_systems": 48
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=most:3/10:4/5;g=harmonic": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "harmonic",
+    "family": "most",
+    "p": null,
+    "p_str": null,
+    "quantifier": "most:3/10:4/5",
+    "setting_id": "Q=most:3/10:4/5;g=harmonic",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8559,
+    "distinct_systems": 1238,
+    "solver_calls": 1288,
+    "trivial_systems": 48
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=power:1;g=exp:1/2": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": true,
+   "setting": {
+    "concave": true,
+    "discount": "exp:1/2",
+    "exact_integer_power": true,
+    "family": "power",
+    "p": 1.0,
+    "p_str": "1",
+    "quantifier": "power:1",
+    "setting_id": "Q=power:1;g=exp:1/2",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8694,
+    "distinct_systems": 1108,
+    "solver_calls": 1144,
+    "trivial_systems": 43
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=power:1;g=exp:1/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": true,
+   "setting": {
+    "concave": true,
+    "discount": "exp:1/4",
+    "exact_integer_power": true,
+    "family": "power",
+    "p": 1.0,
+    "p_str": "1",
+    "quantifier": "power:1",
+    "setting_id": "Q=power:1;g=exp:1/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8658,
+    "distinct_systems": 1149,
+    "solver_calls": 1182,
+    "trivial_systems": 38
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=power:1;g=exp:3/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": true,
+   "setting": {
+    "concave": true,
+    "discount": "exp:3/4",
+    "exact_integer_power": true,
+    "family": "power",
+    "p": 1.0,
+    "p_str": "1",
+    "quantifier": "power:1",
+    "setting_id": "Q=power:1;g=exp:3/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8650,
+    "distinct_systems": 1157,
+    "solver_calls": 1247,
+    "trivial_systems": 38
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=power:1;g=harmonic": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": true,
+   "setting": {
+    "concave": true,
+    "discount": "harmonic",
+    "exact_integer_power": true,
+    "family": "power",
+    "p": 1.0,
+    "p_str": "1",
+    "quantifier": "power:1",
+    "setting_id": "Q=power:1;g=harmonic",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8687,
+    "distinct_systems": 1116,
+    "solver_calls": 1166,
+    "trivial_systems": 42
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=power:2;g=exp:1/2": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:1/2",
+    "exact_integer_power": true,
+    "family": "power",
+    "p": 2.0,
+    "p_str": "2",
+    "quantifier": "power:2",
+    "setting_id": "Q=power:2;g=exp:1/2",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8647,
+    "distinct_systems": 1160,
+    "solver_calls": 1232,
+    "trivial_systems": 38
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=power:2;g=exp:1/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:1/4",
+    "exact_integer_power": true,
+    "family": "power",
+    "p": 2.0,
+    "p_str": "2",
+    "quantifier": "power:2",
+    "setting_id": "Q=power:2;g=exp:1/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8658,
+    "distinct_systems": 1149,
+    "solver_calls": 1182,
+    "trivial_systems": 38
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=power:2;g=exp:3/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:3/4",
+    "exact_integer_power": true,
+    "family": "power",
+    "p": 2.0,
+    "p_str": "2",
+    "quantifier": "power:2",
+    "setting_id": "Q=power:2;g=exp:3/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8665,
+    "distinct_systems": 1142,
+    "solver_calls": 1234,
+    "trivial_systems": 38
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=power:2;g=harmonic": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "harmonic",
+    "exact_integer_power": true,
+    "family": "power",
+    "p": 2.0,
+    "p_str": "2",
+    "quantifier": "power:2",
+    "setting_id": "Q=power:2;g=harmonic",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8631,
+    "distinct_systems": 1176,
+    "solver_calls": 1264,
+    "trivial_systems": 38
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=power:4;g=exp:1/2": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:1/2",
+    "exact_integer_power": true,
+    "family": "power",
+    "p": 4.0,
+    "p_str": "4",
+    "quantifier": "power:4",
+    "setting_id": "Q=power:4;g=exp:1/2",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8665,
+    "distinct_systems": 1142,
+    "solver_calls": 1232,
+    "trivial_systems": 38
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=power:4;g=exp:1/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:1/4",
+    "exact_integer_power": true,
+    "family": "power",
+    "p": 4.0,
+    "p_str": "4",
+    "quantifier": "power:4",
+    "setting_id": "Q=power:4;g=exp:1/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8658,
+    "distinct_systems": 1149,
+    "solver_calls": 1190,
+    "trivial_systems": 38
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=power:4;g=exp:3/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:3/4",
+    "exact_integer_power": true,
+    "family": "power",
+    "p": 4.0,
+    "p_str": "4",
+    "quantifier": "power:4",
+    "setting_id": "Q=power:4;g=exp:3/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8665,
+    "distinct_systems": 1142,
+    "solver_calls": 1234,
+    "trivial_systems": 38
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=power:4;g=harmonic": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "harmonic",
+    "exact_integer_power": true,
+    "family": "power",
+    "p": 4.0,
+    "p_str": "4",
+    "quantifier": "power:4",
+    "setting_id": "Q=power:4;g=harmonic",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 8665,
+    "distinct_systems": 1142,
+    "solver_calls": 1236,
+    "trivial_systems": 38
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=ramp:3/10;g=exp:1/2": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": true,
+    "discount": "exp:1/2",
+    "family": "ramp",
+    "p": null,
+    "p_str": null,
+    "quantifier": "ramp:3/10",
+    "ramp": "3/10",
+    "setting_id": "Q=ramp:3/10;g=exp:1/2",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 6703,
+    "distinct_systems": 1483,
+    "solver_calls": 1497,
+    "trivial_systems": 1659
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=ramp:3/10;g=exp:1/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": true,
+    "discount": "exp:1/4",
+    "family": "ramp",
+    "p": null,
+    "p_str": null,
+    "quantifier": "ramp:3/10",
+    "ramp": "3/10",
+    "setting_id": "Q=ramp:3/10;g=exp:1/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 6703,
+    "distinct_systems": 1483,
+    "solver_calls": 1497,
+    "trivial_systems": 1659
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=ramp:3/10;g=exp:3/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": true,
+    "discount": "exp:3/4",
+    "family": "ramp",
+    "p": null,
+    "p_str": null,
+    "quantifier": "ramp:3/10",
+    "ramp": "3/10",
+    "setting_id": "Q=ramp:3/10;g=exp:3/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 6703,
+    "distinct_systems": 1483,
+    "solver_calls": 1497,
+    "trivial_systems": 1659
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=ramp:3/10;g=harmonic": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": true,
+    "discount": "harmonic",
+    "family": "ramp",
+    "p": null,
+    "p_str": null,
+    "quantifier": "ramp:3/10",
+    "ramp": "3/10",
+    "setting_id": "Q=ramp:3/10;g=harmonic",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 6703,
+    "distinct_systems": 1483,
+    "solver_calls": 1497,
+    "trivial_systems": 1659
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=step:1/2;g=exp:1/2": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:1/2",
+    "family": "step",
+    "p": null,
+    "p_str": null,
+    "quantifier": "step:1/2",
+    "setting_id": "Q=step:1/2;g=exp:1/2",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 6705,
+    "distinct_systems": 1569,
+    "solver_calls": 1597,
+    "trivial_systems": 1571
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=step:1/2;g=exp:1/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:1/4",
+    "family": "step",
+    "p": null,
+    "p_str": null,
+    "quantifier": "step:1/2",
+    "setting_id": "Q=step:1/2;g=exp:1/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 6705,
+    "distinct_systems": 1569,
+    "solver_calls": 1597,
+    "trivial_systems": 1571
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=step:1/2;g=exp:3/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:3/4",
+    "family": "step",
+    "p": null,
+    "p_str": null,
+    "quantifier": "step:1/2",
+    "setting_id": "Q=step:1/2;g=exp:3/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 6705,
+    "distinct_systems": 1569,
+    "solver_calls": 1597,
+    "trivial_systems": 1571
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=step:1/2;g=harmonic": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "harmonic",
+    "family": "step",
+    "p": null,
+    "p_str": null,
+    "quantifier": "step:1/2",
+    "setting_id": "Q=step:1/2;g=harmonic",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 6705,
+    "distinct_systems": 1569,
+    "solver_calls": 1597,
+    "trivial_systems": 1571
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=step:1/4;g=exp:1/2": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:1/2",
+    "family": "step",
+    "p": null,
+    "p_str": null,
+    "quantifier": "step:1/4",
+    "setting_id": "Q=step:1/4;g=exp:1/2",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 2126,
+    "distinct_systems": 707,
+    "solver_calls": 707,
+    "trivial_systems": 7012
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=step:1/4;g=exp:1/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:1/4",
+    "family": "step",
+    "p": null,
+    "p_str": null,
+    "quantifier": "step:1/4",
+    "setting_id": "Q=step:1/4;g=exp:1/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 2126,
+    "distinct_systems": 707,
+    "solver_calls": 707,
+    "trivial_systems": 7012
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=step:1/4;g=exp:3/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:3/4",
+    "family": "step",
+    "p": null,
+    "p_str": null,
+    "quantifier": "step:1/4",
+    "setting_id": "Q=step:1/4;g=exp:3/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 2126,
+    "distinct_systems": 707,
+    "solver_calls": 707,
+    "trivial_systems": 7012
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=step:1/4;g=harmonic": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "harmonic",
+    "family": "step",
+    "p": null,
+    "p_str": null,
+    "quantifier": "step:1/4",
+    "setting_id": "Q=step:1/4;g=harmonic",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 2126,
+    "distinct_systems": 707,
+    "solver_calls": 707,
+    "trivial_systems": 7012
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=step:3/4;g=exp:1/2": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:1/2",
+    "family": "step",
+    "p": null,
+    "p_str": null,
+    "quantifier": "step:3/4",
+    "setting_id": "Q=step:3/4;g=exp:1/2",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 7834,
+    "distinct_systems": 1587,
+    "solver_calls": 1659,
+    "trivial_systems": 424
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=step:3/4;g=exp:1/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:1/4",
+    "family": "step",
+    "p": null,
+    "p_str": null,
+    "quantifier": "step:3/4",
+    "setting_id": "Q=step:3/4;g=exp:1/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 7834,
+    "distinct_systems": 1587,
+    "solver_calls": 1659,
+    "trivial_systems": 424
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=step:3/4;g=exp:3/4": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "exp:3/4",
+    "family": "step",
+    "p": null,
+    "p_str": null,
+    "quantifier": "step:3/4",
+    "setting_id": "Q=step:3/4;g=exp:3/4",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 7834,
+    "distinct_systems": 1587,
+    "solver_calls": 1659,
+    "trivial_systems": 424
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  },
+  "Q=step:3/4;g=harmonic": {
+   "arithmetic": "exact-rational",
+   "classes": {
+    "free": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    },
+    "nonnegative": {
+     "by_n": {
+      "2": {
+       "graphs": 3,
+       "reproducible": 3,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "3": {
+       "graphs": 16,
+       "reproducible": 16,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "4": {
+       "graphs": 218,
+       "reproducible": 218,
+       "separated": 0,
+       "unresolved": 0
+      },
+      "5": {
+       "graphs": 9608,
+       "reproducible": 9608,
+       "separated": 0,
+       "unresolved": 0
+      }
+     },
+     "smallest_by_edges": null,
+     "smallest_by_n": {},
+     "smallest_by_vertices": null,
+     "total": {
+      "graphs": 9845,
+      "reproducible": 9845,
+      "separated": 0,
+      "separated_fraction": 0.0,
+      "separated_wilson95": [
+       0.0,
+       0.000390041695437557
+      ],
+      "unresolved": 0
+     }
+    }
+   },
+   "linear_control": false,
+   "setting": {
+    "concave": false,
+    "discount": "harmonic",
+    "family": "step",
+    "p": null,
+    "p_str": null,
+    "quantifier": "step:3/4",
+    "setting_id": "Q=step:3/4;g=harmonic",
+    "strict_discount": true
+   },
+   "solver": {
+    "cache_hits": 7834,
+    "distinct_systems": 1587,
+    "solver_calls": 1659,
+    "trivial_systems": 424
+   },
+   "units": 7,
+   "unresolved_reasons": {}
+  }
+ },
+ "run": {
+  "adapter": "enumeration",
+  "class": "digraphs",
+  "config_sha256": "b1260990f849136f42d9b1ed85fd7d310a56f9547def7cb0e601ab4ca955750f",
+  "git_revision": "655612d2b4f1280d469d16e17da5b6009e6766ef",
+  "max_witnesses": 10,
+  "mode": "expressivity",
+  "n_max": 5,
+  "n_min": 2,
+  "outcomes": {
+   "done": 224,
+   "failed": 0,
+   "unresolved": 0
+  },
+  "peak_rss": "not recorded in the run files",
+  "planned_units": 224,
+  "results_sha256": "ca9be4a5b137fa2df31fe5c890d7b17de8721c7e5da23cf59c05a26dffb38ec7",
+  "run_id": "enum-digraphs-expr-20261108",
+  "settings_configured": 32,
+  "timing": {
+   "created": 1794145559.1907418,
+   "execution_seconds_upper_bound": 102.5,
+   "last_heartbeat": 1794145661.7269952,
+   "note": "derived from manifest.created and the last heartbeat in progress.json; a run resumed after a pause overstates it; per-unit time and RAM are not recorded in result files",
+   "validated_at": 1794146233.7492828
+  },
+  "units": 224,
+  "validation_notes": {
+   "graphs_by_n": {
+    "2": 3,
+    "3": 16,
+    "4": 218,
+    "5": 9608
+   },
+   "recompute_mode": "full",
+   "theorem_violations": 0,
+   "units_reevaluated": 224,
+   "unresolved_units": 0,
+   "witnesses_verified": 0
+  }
+ },
+ "summary_version": "fcg-s4-enumeration-summary-1",
+ "totals_over_settings": {
+  "free": {
+   "graphs": 315040,
+   "reproducible": 315040,
+   "separated": 0,
+   "unresolved": 0
+  },
+  "nonnegative": {
+   "graphs": 315040,
+   "reproducible": 315040,
+   "separated": 0,
+   "unresolved": 0
+  }
+ },
+ "unresolved_policy": "unresolved comparisons/graphs are counted, never treated as failures or separations; rates are given with the unresolved upper bound"
+}

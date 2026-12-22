@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# run directories produced by experiments/runner.py
+results/
+# admission gate, rebuilt locally by research/gate_build.py after a green test run
+research/gate/
+# Lean build output
+lean/.lake/

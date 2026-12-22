@@ -1,0 +1,11 @@
+graph,n,directed,reachable_pair_fraction,all_ordered_pairs_reachable,zero_reach_nodes,widest_eccentricity,ranking_units,unresolved_units
+ca-GrQc,5242,False,0.6292660203232794,False,1,17,58,0
+ca-GrQc-lcc,4158,False,1.0,True,0,17,58,0
+ego-Facebook,4039,False,1.0,True,0,8,58,0
+email-Eu-core,1005,True,0.785345186418505,False,40,7,58,0
+email-Eu-core-scc,803,True,1.0,True,0,6,58,0
+p2p-Gnutella08,6301,True,0.3311687991072216,False,80,20,58,2
+p2p-Gnutella08-scc,2068,True,1.0,True,0,19,58,1
+roadNet-PA-bfs5000,5000,False,1.0,True,0,66,58,0
+soc-sign-bitcoinotc,5881,True,0.8005897291751253,False,23,11,58,0
+wiki-Vote,7115,True,0.23600849610924268,False,4734,10,58,0

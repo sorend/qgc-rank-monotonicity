@@ -1,0 +1,2645 @@
+{
+ "certified": [
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    0,
+    3
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "7/120",
+     "y_before": "7/120",
+     "z_after": "29/480",
+     "z_before": "1/20"
+    },
+    "strict_lead_before": true,
+    "y_improves": false
+   },
+   "competitor": 12,
+   "gainer": 3,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      12
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      7,
+      11
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "n": 13,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "48c8a38a5d1bfb2e5fd822e2e727eaa103129dc0bee2e9b75d97728191de6a4c",
+   "kind": "strict-lead",
+   "setting": {
+    "discount": {
+     "delta": "1/2",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "a": "3/10",
+     "b": "4/5",
+     "family": "most"
+    }
+   },
+   "setting_id": "Q=most:3/10:4/5;g=exp:1/2"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    0,
+    4
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "0",
+     "y_before": "0",
+     "z_after": "1/10",
+     "z_before": "0"
+    },
+    "strict_lead_before": false,
+    "y_improves": false
+   },
+   "competitor": 3,
+   "gainer": 4,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "n": 5,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "0b7519ff797849cf07c2d8254f849902973dc2433094ef8b7121e2c9c31af566",
+   "kind": "tie-start",
+   "setting": {
+    "discount": {
+     "delta": "1/2",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "a": "3/10",
+     "b": "4/5",
+     "family": "most"
+    }
+   },
+   "setting_id": "Q=most:3/10:4/5;g=exp:1/2"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    0,
+    2
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "3/320",
+     "y_before": "3/320",
+     "z_after": "17/1280",
+     "z_before": "1/160"
+    },
+    "strict_lead_before": true,
+    "y_improves": false
+   },
+   "competitor": 3,
+   "gainer": 2,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      8,
+      7
+     ]
+    ],
+    "n": 9,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "7632b2a7875fd0a0aaedb23c7f2a7cd35c81fcae39ca181e2a5b70492b715406",
+   "kind": "strict-lead",
+   "setting": {
+    "discount": {
+     "delta": "1/4",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "a": "3/10",
+     "b": "4/5",
+     "family": "most"
+    }
+   },
+   "setting_id": "Q=most:3/10:4/5;g=exp:1/4"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    0,
+    4
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "0",
+     "y_before": "0",
+     "z_after": "1/40",
+     "z_before": "0"
+    },
+    "strict_lead_before": false,
+    "y_improves": false
+   },
+   "competitor": 3,
+   "gainer": 4,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "n": 5,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "0b7519ff797849cf07c2d8254f849902973dc2433094ef8b7121e2c9c31af566",
+   "kind": "tie-start",
+   "setting": {
+    "discount": {
+     "delta": "1/4",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "a": "3/10",
+     "b": "4/5",
+     "family": "most"
+    }
+   },
+   "setting_id": "Q=most:3/10:4/5;g=exp:1/4"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    0,
+    3
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "13203/33280",
+     "y_before": "11943/33280",
+     "z_after": "6687/16640",
+     "z_before": "11709/33280"
+    },
+    "strict_lead_before": true,
+    "y_improves": true
+   },
+   "competitor": 4,
+   "gainer": 3,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      2,
+      9
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      9,
+      2
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      10,
+      7
+     ],
+     [
+      11,
+      6
+     ],
+     [
+      12,
+      3
+     ],
+     [
+      12,
+      6
+     ],
+     [
+      13,
+      8
+     ],
+     [
+      13,
+      10
+     ]
+    ],
+    "n": 14,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "f12be2880cd99925032a64d5040c3c6e5a21c0e69ebe76f93dab8daad9d4c49e",
+   "kind": "strict-lead",
+   "setting": {
+    "discount": {
+     "delta": "3/4",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "a": "3/10",
+     "b": "4/5",
+     "family": "most"
+    }
+   },
+   "setting_id": "Q=most:3/10:4/5;g=exp:3/4"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    0,
+    4
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "0",
+     "y_before": "0",
+     "z_after": "9/40",
+     "z_before": "0"
+    },
+    "strict_lead_before": false,
+    "y_improves": false
+   },
+   "competitor": 3,
+   "gainer": 4,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "n": 5,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "0b7519ff797849cf07c2d8254f849902973dc2433094ef8b7121e2c9c31af566",
+   "kind": "tie-start",
+   "setting": {
+    "discount": {
+     "delta": "3/4",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "a": "3/10",
+     "b": "4/5",
+     "family": "most"
+    }
+   },
+   "setting_id": "Q=most:3/10:4/5;g=exp:3/4"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    1,
+    5
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "7/60",
+     "y_before": "7/60",
+     "z_after": "43/360",
+     "z_before": "19/180"
+    },
+    "strict_lead_before": true,
+    "y_improves": false
+   },
+   "competitor": 11,
+   "gainer": 5,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      12
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      7,
+      11
+     ],
+     [
+      9,
+      10
+     ]
+    ],
+    "n": 13,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "48c8a38a5d1bfb2e5fd822e2e727eaa103129dc0bee2e9b75d97728191de6a4c",
+   "kind": "strict-lead",
+   "setting": {
+    "discount": {
+     "family": "harmonic"
+    },
+    "quantifier": {
+     "a": "3/10",
+     "b": "4/5",
+     "family": "most"
+    }
+   },
+   "setting_id": "Q=most:3/10:4/5;g=harmonic"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    0,
+    4
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "0",
+     "y_before": "0",
+     "z_after": "1/5",
+     "z_before": "0"
+    },
+    "strict_lead_before": false,
+    "y_improves": false
+   },
+   "competitor": 3,
+   "gainer": 4,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "n": 5,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "0b7519ff797849cf07c2d8254f849902973dc2433094ef8b7121e2c9c31af566",
+   "kind": "tie-start",
+   "setting": {
+    "discount": {
+     "family": "harmonic"
+    },
+    "quantifier": {
+     "a": "3/10",
+     "b": "4/5",
+     "family": "most"
+    }
+   },
+   "setting_id": "Q=most:3/10:4/5;g=harmonic"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    4,
+    7
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "21/128",
+     "y_before": "179/1152",
+     "z_after": "379/2304",
+     "z_before": "353/2304"
+    },
+    "strict_lead_before": true,
+    "y_improves": true
+   },
+   "competitor": 6,
+   "gainer": 7,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      2,
+      9
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      12
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      6,
+      11
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      7,
+      12
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      8,
+      12
+     ],
+     [
+      9,
+      12
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      10,
+      5
+     ],
+     [
+      10,
+      6
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      11,
+      9
+     ],
+     [
+      11,
+      10
+     ],
+     [
+      12,
+      1
+     ],
+     [
+      12,
+      2
+     ],
+     [
+      12,
+      3
+     ],
+     [
+      12,
+      4
+     ]
+    ],
+    "n": 13,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "4717c8050662bd8eaf4b8845b159b731137be7fb56de05353dfb19aaa29b80ef",
+   "kind": "strict-lead",
+   "setting": {
+    "discount": {
+     "delta": "1/2",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "2"
+    }
+   },
+   "setting_id": "Q=power:2;g=exp:1/2"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    1,
+    3
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "79/288",
+     "y_before": "23/96",
+     "z_after": "5/18",
+     "z_before": "23/96"
+    },
+    "strict_lead_before": false,
+    "y_improves": true
+   },
+   "competitor": 6,
+   "gainer": 3,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      5
+     ]
+    ],
+    "n": 7,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "121b4ce2d55c958c3e6df395bca1df62532c2f117c27e1a57ce05c5a75256ce7",
+   "kind": "tie-start",
+   "setting": {
+    "discount": {
+     "delta": "1/2",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "2"
+    }
+   },
+   "setting_id": "Q=power:2;g=exp:1/2"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    11,
+    8
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "67/960",
+     "y_before": "307/4800",
+     "z_after": "7/100",
+     "z_before": "307/4800"
+    },
+    "strict_lead_before": false,
+    "y_improves": true
+   },
+   "competitor": 10,
+   "gainer": 8,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      1,
+      14
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      14
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      11
+     ],
+     [
+      5,
+      12
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      8,
+      14
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      10,
+      5
+     ],
+     [
+      10,
+      13
+     ],
+     [
+      10,
+      14
+     ],
+     [
+      11,
+      4
+     ],
+     [
+      11,
+      9
+     ],
+     [
+      11,
+      15
+     ],
+     [
+      12,
+      3
+     ],
+     [
+      12,
+      5
+     ],
+     [
+      12,
+      6
+     ],
+     [
+      12,
+      9
+     ],
+     [
+      13,
+      8
+     ],
+     [
+      14,
+      4
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      14,
+      9
+     ],
+     [
+      14,
+      13
+     ],
+     [
+      15,
+      1
+     ],
+     [
+      15,
+      6
+     ],
+     [
+      15,
+      14
+     ]
+    ],
+    "n": 16,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "c8cfd1e56951fcbacd03d731d82415dab492606388aebdf45b6ee24f9f845317",
+   "kind": "tie-start",
+   "setting": {
+    "discount": {
+     "delta": "1/4",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "2"
+    }
+   },
+   "setting_id": "Q=power:2;g=exp:1/4"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    9,
+    8
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "3621/6400",
+     "y_before": "3537/6400",
+     "z_after": "57/100",
+     "z_before": "3477/6400"
+    },
+    "strict_lead_before": true,
+    "y_improves": true
+   },
+   "competitor": 5,
+   "gainer": 8,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      9
+     ],
+     [
+      2,
+      10
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      4,
+      10
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      8,
+      7
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      9,
+      2
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      10,
+      3
+     ],
+     [
+      10,
+      7
+     ],
+     [
+      10,
+      9
+     ]
+    ],
+    "n": 11,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "f4017414bc7cfe357edb8991a6b5b3e03241e85ff9c00f8f5d59ede2ef2c77a5",
+   "kind": "strict-lead",
+   "setting": {
+    "discount": {
+     "delta": "3/4",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "2"
+    }
+   },
+   "setting_id": "Q=power:2;g=exp:3/4"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    1,
+    5
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "927/1600",
+     "y_before": "867/1600",
+     "z_after": "237/400",
+     "z_before": "867/1600"
+    },
+    "strict_lead_before": false,
+    "y_improves": true
+   },
+   "competitor": 4,
+   "gainer": 5,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "n": 6,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "25f7233246b0ee21bdaa0f6773ae2870625cb88c9a7fa2c4e4f0c5f29e5e1754",
+   "kind": "tie-start",
+   "setting": {
+    "discount": {
+     "delta": "3/4",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "2"
+    }
+   },
+   "setting_id": "Q=power:2;g=exp:3/4"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    11,
+    8
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "347/675",
+     "y_before": "673/1350",
+     "z_after": "13/25",
+     "z_before": "673/1350"
+    },
+    "strict_lead_before": false,
+    "y_improves": true
+   },
+   "competitor": 10,
+   "gainer": 8,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      1,
+      14
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      2,
+      12
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      3,
+      14
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      11
+     ],
+     [
+      5,
+      12
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      8,
+      14
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      10,
+      5
+     ],
+     [
+      10,
+      13
+     ],
+     [
+      10,
+      14
+     ],
+     [
+      11,
+      4
+     ],
+     [
+      11,
+      9
+     ],
+     [
+      11,
+      15
+     ],
+     [
+      12,
+      3
+     ],
+     [
+      12,
+      5
+     ],
+     [
+      12,
+      6
+     ],
+     [
+      12,
+      9
+     ],
+     [
+      13,
+      8
+     ],
+     [
+      14,
+      4
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      14,
+      9
+     ],
+     [
+      14,
+      13
+     ],
+     [
+      15,
+      1
+     ],
+     [
+      15,
+      6
+     ],
+     [
+      15,
+      14
+     ]
+    ],
+    "n": 16,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "c8cfd1e56951fcbacd03d731d82415dab492606388aebdf45b6ee24f9f845317",
+   "kind": "tie-start",
+   "setting": {
+    "discount": {
+     "family": "harmonic"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "2"
+    }
+   },
+   "setting_id": "Q=power:2;g=harmonic"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    6,
+    5
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "17/64",
+     "y_before": "41/162",
+     "z_after": "97/324",
+     "z_before": "811/3456"
+    },
+    "strict_lead_before": true,
+    "y_improves": true
+   },
+   "competitor": 3,
+   "gainer": 5,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ],
+    "n": 7,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "044b81bc543181006e8394c47f887a9d7aebb476fba547592fd36deffbd1d253",
+   "kind": "strict-lead",
+   "setting": {
+    "discount": {
+     "delta": "1/2",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "4"
+    }
+   },
+   "setting_id": "Q=power:4;g=exp:1/2"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    1,
+    5
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "1043/5000",
+     "y_before": "913/5000",
+     "z_after": "641/2500",
+     "z_before": "913/5000"
+    },
+    "strict_lead_before": false,
+    "y_improves": true
+   },
+   "competitor": 4,
+   "gainer": 5,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "n": 6,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "25f7233246b0ee21bdaa0f6773ae2870625cb88c9a7fa2c4e4f0c5f29e5e1754",
+   "kind": "tie-start",
+   "setting": {
+    "discount": {
+     "delta": "1/2",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "4"
+    }
+   },
+   "setting_id": "Q=power:4;g=exp:1/2"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    3,
+    1
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "1585/82944",
+     "y_before": "1405/82944",
+     "z_after": "779/36864",
+     "z_before": "1637/110592"
+    },
+    "strict_lead_before": true,
+    "y_improves": true
+   },
+   "competitor": 0,
+   "gainer": 1,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ],
+    "n": 7,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "7815b9def578ee61404ae46757dc0eb63cf30be81be7e5575ac2fcd8263a7974",
+   "kind": "strict-lead",
+   "setting": {
+    "discount": {
+     "delta": "1/4",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "4"
+    }
+   },
+   "setting_id": "Q=power:4;g=exp:1/4"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    1,
+    5
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "473/8000",
+     "y_before": "317/8000",
+     "z_after": "673/10000",
+     "z_before": "317/8000"
+    },
+    "strict_lead_before": false,
+    "y_improves": true
+   },
+   "competitor": 4,
+   "gainer": 5,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "n": 6,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "25f7233246b0ee21bdaa0f6773ae2870625cb88c9a7fa2c4e4f0c5f29e5e1754",
+   "kind": "tie-start",
+   "setting": {
+    "discount": {
+     "delta": "1/4",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "4"
+    }
+   },
+   "setting_id": "Q=power:4;g=exp:1/4"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    6,
+    5
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "147/256",
+     "y_before": "61/108",
+     "z_after": "259/432",
+     "z_before": "14563/27648"
+    },
+    "strict_lead_before": true,
+    "y_improves": true
+   },
+   "competitor": 3,
+   "gainer": 5,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ],
+    "n": 7,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "044b81bc543181006e8394c47f887a9d7aebb476fba547592fd36deffbd1d253",
+   "kind": "strict-lead",
+   "setting": {
+    "discount": {
+     "delta": "3/4",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "4"
+    }
+   },
+   "setting_id": "Q=power:4;g=exp:3/4"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    1,
+    5
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "20151/40000",
+     "y_before": "19371/40000",
+     "z_after": "5673/10000",
+     "z_before": "19371/40000"
+    },
+    "strict_lead_before": false,
+    "y_improves": true
+   },
+   "competitor": 4,
+   "gainer": 5,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "n": 6,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "25f7233246b0ee21bdaa0f6773ae2870625cb88c9a7fa2c4e4f0c5f29e5e1754",
+   "kind": "tie-start",
+   "setting": {
+    "discount": {
+     "delta": "3/4",
+     "family": "exponential"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "4"
+    }
+   },
+   "setting_id": "Q=power:4;g=exp:3/4"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    2,
+    1
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "4177/8192",
+     "y_before": "257/512",
+     "z_after": "17/32",
+     "z_before": "3787/8192"
+    },
+    "strict_lead_before": true,
+    "y_improves": true
+   },
+   "competitor": 3,
+   "gainer": 1,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      8,
+      7
+     ]
+    ],
+    "n": 9,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "120c4c0628db1a31a89af92d6efe3312c8bc8a1e406a10f6a0c8c2184f8288d2",
+   "kind": "strict-lead",
+   "setting": {
+    "discount": {
+     "family": "harmonic"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "4"
+    }
+   },
+   "setting_id": "Q=power:4;g=harmonic"
+  },
+  {
+   "agrees_with_pilot_scores": true,
+   "arc": [
+    1,
+    5
+   ],
+   "certificate": {
+    "reversal": true,
+    "scores": {
+     "y_after": "583/1250",
+     "y_before": "259/625",
+     "z_after": "641/1250",
+     "z_before": "259/625"
+    },
+    "strict_lead_before": false,
+    "y_improves": true
+   },
+   "competitor": 4,
+   "gainer": 5,
+   "graph": {
+    "directed": true,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "n": 6,
+    "version": "fcg-graph-1"
+   },
+   "graph_key": "25f7233246b0ee21bdaa0f6773ae2870625cb88c9a7fa2c4e4f0c5f29e5e1754",
+   "kind": "tie-start",
+   "setting": {
+    "discount": {
+     "family": "harmonic"
+    },
+    "quantifier": {
+     "family": "power",
+     "p": "4"
+    }
+   },
+   "setting_id": "Q=power:4;g=harmonic"
+  }
+ ],
+ "not_certified": [],
+ "run_id": "pilot-20261107"
+}

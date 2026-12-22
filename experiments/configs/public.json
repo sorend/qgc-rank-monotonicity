@@ -1,0 +1,699 @@
+{
+ "bfs_batch": 512,
+ "graphs": [
+  {
+   "directed": true,
+   "n": 1005,
+   "name": "email-Eu-core",
+   "sha256": "bb76dc603733021e0d8b6e97263f06587a9b7aceac22a0a9d476ad601a4c5143"
+  },
+  {
+   "directed": true,
+   "n": 803,
+   "name": "email-Eu-core-scc",
+   "sha256": "80820c436a2df24e654b35181080ad1269fb12ace9678980ae13c957c68c1073"
+  },
+  {
+   "directed": false,
+   "n": 5242,
+   "name": "ca-GrQc",
+   "sha256": "3c0420caf5633c0001a66ca867d37d1f125216c08eb24ad3468508c2ca89d324"
+  },
+  {
+   "directed": false,
+   "n": 4158,
+   "name": "ca-GrQc-lcc",
+   "sha256": "9e85b3d751f0ce37a1a33b09f99ffff6e32854a4014a0e1f6fa3c3fbe75433dc"
+  },
+  {
+   "directed": true,
+   "n": 6301,
+   "name": "p2p-Gnutella08",
+   "sha256": "90af2a5a133d5de48ea448e72ad385eac0455ab412afac1ccbbc137c35a0e3e7"
+  },
+  {
+   "directed": true,
+   "n": 2068,
+   "name": "p2p-Gnutella08-scc",
+   "sha256": "f78985576f0f66b2f0a63df973e35e6555928e66fd050910035d9d700314e06c"
+  },
+  {
+   "directed": true,
+   "n": 7115,
+   "name": "wiki-Vote",
+   "sha256": "e24a68765f65b468708318156a84bec811e872a040f29696c38c27b27d71c53e"
+  },
+  {
+   "directed": true,
+   "n": 5881,
+   "name": "soc-sign-bitcoinotc",
+   "sha256": "9956522855210dde94649647ea5e01734f1265411ffde71a951f5bf921e27610"
+  },
+  {
+   "directed": false,
+   "n": 4039,
+   "name": "ego-Facebook",
+   "sha256": "91bdbd16ea76358e80fdb2535d8e91731ec37f9e8fc1fdc32eb463fc233c6ad2"
+  },
+  {
+   "directed": false,
+   "n": 5000,
+   "name": "roadNet-PA-bfs5000",
+   "sha256": "95cd44626054d340691828d3247b473b940ef0d7996e4da9a697a481ea0fb301"
+  }
+ ],
+ "settings": [
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:1/10;g=harmonic",
+   "quantifier": {
+    "family": "power",
+    "p": "1/10"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:1/10;g=exp:1/4",
+   "quantifier": {
+    "family": "power",
+    "p": "1/10"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=power:1/10;g=exp:1/2",
+   "quantifier": {
+    "family": "power",
+    "p": "1/10"
+   }
+  },
+  {
+   "discount": {
+    "delta": "3/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:1/10;g=exp:3/4",
+   "quantifier": {
+    "family": "power",
+    "p": "1/10"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:1/4;g=harmonic",
+   "quantifier": {
+    "family": "power",
+    "p": "1/4"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:1/4;g=exp:1/4",
+   "quantifier": {
+    "family": "power",
+    "p": "1/4"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=power:1/4;g=exp:1/2",
+   "quantifier": {
+    "family": "power",
+    "p": "1/4"
+   }
+  },
+  {
+   "discount": {
+    "delta": "3/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:1/4;g=exp:3/4",
+   "quantifier": {
+    "family": "power",
+    "p": "1/4"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:1/2;g=harmonic",
+   "quantifier": {
+    "family": "power",
+    "p": "1/2"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:1/2;g=exp:1/4",
+   "quantifier": {
+    "family": "power",
+    "p": "1/2"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=power:1/2;g=exp:1/2",
+   "quantifier": {
+    "family": "power",
+    "p": "1/2"
+   }
+  },
+  {
+   "discount": {
+    "delta": "3/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:1/2;g=exp:3/4",
+   "quantifier": {
+    "family": "power",
+    "p": "1/2"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:1;g=harmonic",
+   "quantifier": {
+    "family": "power",
+    "p": "1"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:1;g=exp:1/4",
+   "quantifier": {
+    "family": "power",
+    "p": "1"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=power:1;g=exp:1/2",
+   "quantifier": {
+    "family": "power",
+    "p": "1"
+   }
+  },
+  {
+   "discount": {
+    "delta": "3/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:1;g=exp:3/4",
+   "quantifier": {
+    "family": "power",
+    "p": "1"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:3/2;g=harmonic",
+   "quantifier": {
+    "family": "power",
+    "p": "3/2"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:3/2;g=exp:1/4",
+   "quantifier": {
+    "family": "power",
+    "p": "3/2"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=power:3/2;g=exp:1/2",
+   "quantifier": {
+    "family": "power",
+    "p": "3/2"
+   }
+  },
+  {
+   "discount": {
+    "delta": "3/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:3/2;g=exp:3/4",
+   "quantifier": {
+    "family": "power",
+    "p": "3/2"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:2;g=harmonic",
+   "quantifier": {
+    "family": "power",
+    "p": "2"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:2;g=exp:1/4",
+   "quantifier": {
+    "family": "power",
+    "p": "2"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=power:2;g=exp:1/2",
+   "quantifier": {
+    "family": "power",
+    "p": "2"
+   }
+  },
+  {
+   "discount": {
+    "delta": "3/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:2;g=exp:3/4",
+   "quantifier": {
+    "family": "power",
+    "p": "2"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:4;g=harmonic",
+   "quantifier": {
+    "family": "power",
+    "p": "4"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:4;g=exp:1/4",
+   "quantifier": {
+    "family": "power",
+    "p": "4"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=power:4;g=exp:1/2",
+   "quantifier": {
+    "family": "power",
+    "p": "4"
+   }
+  },
+  {
+   "discount": {
+    "delta": "3/4",
+    "family": "exponential"
+   },
+   "id": "Q=power:4;g=exp:3/4",
+   "quantifier": {
+    "family": "power",
+    "p": "4"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=most:3/10:4/5;g=harmonic",
+   "quantifier": {
+    "family": "most",
+    "hi": "4/5",
+    "lo": "3/10"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/4",
+    "family": "exponential"
+   },
+   "id": "Q=most:3/10:4/5;g=exp:1/4",
+   "quantifier": {
+    "family": "most",
+    "hi": "4/5",
+    "lo": "3/10"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=most:3/10:4/5;g=exp:1/2",
+   "quantifier": {
+    "family": "most",
+    "hi": "4/5",
+    "lo": "3/10"
+   }
+  },
+  {
+   "discount": {
+    "delta": "3/4",
+    "family": "exponential"
+   },
+   "id": "Q=most:3/10:4/5;g=exp:3/4",
+   "quantifier": {
+    "family": "most",
+    "hi": "4/5",
+    "lo": "3/10"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=ramp:3/10;g=harmonic",
+   "quantifier": {
+    "family": "ramp",
+    "threshold": "3/10"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/4",
+    "family": "exponential"
+   },
+   "id": "Q=ramp:3/10;g=exp:1/4",
+   "quantifier": {
+    "family": "ramp",
+    "threshold": "3/10"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=ramp:3/10;g=exp:1/2",
+   "quantifier": {
+    "family": "ramp",
+    "threshold": "3/10"
+   }
+  },
+  {
+   "discount": {
+    "delta": "3/4",
+    "family": "exponential"
+   },
+   "id": "Q=ramp:3/10;g=exp:3/4",
+   "quantifier": {
+    "family": "ramp",
+    "threshold": "3/10"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=step:1/4;g=harmonic",
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/4"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/4",
+    "family": "exponential"
+   },
+   "id": "Q=step:1/4;g=exp:1/4",
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/4"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=step:1/4;g=exp:1/2",
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/4"
+   }
+  },
+  {
+   "discount": {
+    "delta": "3/4",
+    "family": "exponential"
+   },
+   "id": "Q=step:1/4;g=exp:3/4",
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/4"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=step:1/2;g=harmonic",
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/2"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/4",
+    "family": "exponential"
+   },
+   "id": "Q=step:1/2;g=exp:1/4",
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/2"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=step:1/2;g=exp:1/2",
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/2"
+   }
+  },
+  {
+   "discount": {
+    "delta": "3/4",
+    "family": "exponential"
+   },
+   "id": "Q=step:1/2;g=exp:3/4",
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/2"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=step:3/4;g=harmonic",
+   "quantifier": {
+    "family": "step",
+    "threshold": "3/4"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/4",
+    "family": "exponential"
+   },
+   "id": "Q=step:3/4;g=exp:1/4",
+   "quantifier": {
+    "family": "step",
+    "threshold": "3/4"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=step:3/4;g=exp:1/2",
+   "quantifier": {
+    "family": "step",
+    "threshold": "3/4"
+   }
+  },
+  {
+   "discount": {
+    "delta": "3/4",
+    "family": "exponential"
+   },
+   "id": "Q=step:3/4;g=exp:3/4",
+   "quantifier": {
+    "family": "step",
+    "threshold": "3/4"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:1/1000;g=harmonic",
+   "quantifier": {
+    "family": "power",
+    "p": "1/1000"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=power:1/1000;g=exp:1/2",
+   "quantifier": {
+    "family": "power",
+    "p": "1/1000"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:1/100;g=harmonic",
+   "quantifier": {
+    "family": "power",
+    "p": "1/100"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=power:1/100;g=exp:1/2",
+   "quantifier": {
+    "family": "power",
+    "p": "1/100"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:8;g=harmonic",
+   "quantifier": {
+    "family": "power",
+    "p": "8"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=power:8;g=exp:1/2",
+   "quantifier": {
+    "family": "power",
+    "p": "8"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:16;g=harmonic",
+   "quantifier": {
+    "family": "power",
+    "p": "16"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=power:16;g=exp:1/2",
+   "quantifier": {
+    "family": "power",
+    "p": "16"
+   }
+  },
+  {
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:32;g=harmonic",
+   "quantifier": {
+    "family": "power",
+    "p": "32"
+   }
+  },
+  {
+   "discount": {
+    "delta": "1/2",
+    "family": "exponential"
+   },
+   "id": "Q=power:32;g=exp:1/2",
+   "quantifier": {
+    "family": "power",
+    "p": "32"
+   }
+  }
+ ],
+ "validation": {
+  "full_graph_max_n": 1500,
+  "sample_batches": 2,
+  "sample_nodes": 100,
+  "sample_settings": 3,
+  "seed": 20261108
+ }
+}

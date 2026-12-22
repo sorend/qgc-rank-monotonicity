@@ -1,0 +1,621 @@
+{
+ "manifest_version": "fcg-public-manifest-1",
+ "panel": {
+  "ca-GrQc": {
+   "graph_bytes": 115940,
+   "graph_sha256": "3c0420caf5633c0001a66ca867d37d1f125216c08eb24ad3468508c2ca89d324",
+   "role": "required; undirected, many components (unreachable sources dominate), sparse",
+   "source": "ca-GrQc",
+   "stats": {
+    "bfs_arcs": 28968,
+    "directed": false,
+    "edges": 14484,
+    "isolated_nodes": 1,
+    "nodes": 5242,
+    "weak_components": 355,
+    "weak_largest": 4158,
+    "weak_singletons": 1
+   },
+   "transform": null
+  },
+  "ca-GrQc-lcc": {
+   "graph_bytes": 107444,
+   "graph_sha256": "9e85b3d751f0ce37a1a33b09f99ffff6e32854a4014a0e1f6fa3c3fbe75433dc",
+   "role": "sensitivity: largest connected component only (4,158 nodes), labelled variant",
+   "source": "ca-GrQc",
+   "stats": {
+    "bfs_arcs": 26844,
+    "directed": false,
+    "edges": 13422,
+    "isolated_nodes": 0,
+    "nodes": 4158,
+    "weak_components": 1,
+    "weak_largest": 4158,
+    "weak_singletons": 0
+   },
+   "transform": {
+    "connection": "weak",
+    "kind": "largest_component"
+   }
+  },
+  "ego-Facebook": {
+   "graph_bytes": 705940,
+   "graph_sha256": "91bdbd16ea76358e80fdb2535d8e91731ec37f9e8fc1fdc32eb463fc233c6ad2",
+   "role": "undirected, connected, dense (88k edges), small diameter: a no-unreachable-source baseline",
+   "source": "ego-Facebook",
+   "stats": {
+    "bfs_arcs": 176468,
+    "directed": false,
+    "edges": 88234,
+    "isolated_nodes": 0,
+    "nodes": 4039,
+    "weak_components": 1,
+    "weak_largest": 4039,
+    "weak_singletons": 0
+   },
+   "transform": null
+  },
+  "email-Eu-core": {
+   "graph_bytes": 199499,
+   "graph_sha256": "bb76dc603733021e0d8b6e97263f06587a9b7aceac22a0a9d476ad601a4c5143",
+   "role": "required; directed, dense-ish (25k arcs), one giant WCC with 19 stragglers, SCC 803 of 1005",
+   "source": "email-Eu-core",
+   "stats": {
+    "arcs": 24929,
+    "bfs_arcs": 24929,
+    "directed": true,
+    "nodes": 1005,
+    "reciprocal_arc_fraction": 0.7112198644149385,
+    "strong_components": 203,
+    "strong_largest": 803,
+    "strong_singletons": 202,
+    "weak_components": 20,
+    "weak_largest": 986,
+    "weak_singletons": 19,
+    "zero_in_degree": 40,
+    "zero_out_degree": 181
+   },
+   "transform": null
+  },
+  "email-Eu-core-scc": {
+   "graph_bytes": 193170,
+   "graph_sha256": "80820c436a2df24e654b35181080ad1269fb12ace9678980ae13c957c68c1073",
+   "role": "sensitivity: strongly connected variant (the regime of the high-power limit theorem)",
+   "source": "email-Eu-core",
+   "stats": {
+    "arcs": 24138,
+    "bfs_arcs": 24138,
+    "directed": true,
+    "nodes": 803,
+    "reciprocal_arc_fraction": 0.7345264727815063,
+    "strong_components": 1,
+    "strong_largest": 803,
+    "strong_singletons": 0,
+    "weak_components": 1,
+    "weak_largest": 803,
+    "weak_singletons": 0,
+    "zero_in_degree": 0,
+    "zero_out_degree": 0
+   },
+   "transform": {
+    "connection": "strong",
+    "kind": "largest_component"
+   }
+  },
+  "p2p-Gnutella08": {
+   "graph_bytes": 166283,
+   "graph_sha256": "90af2a5a133d5de48ea448e72ad385eac0455ab412afac1ccbbc137c35a0e3e7",
+   "role": "required; directed, sparse, one WCC but SCC covers only a third of the nodes",
+   "source": "p2p-Gnutella08",
+   "stats": {
+    "arcs": 20777,
+    "bfs_arcs": 20777,
+    "directed": true,
+    "nodes": 6301,
+    "reciprocal_arc_fraction": 0.0,
+    "strong_components": 4234,
+    "strong_largest": 2068,
+    "strong_singletons": 4233,
+    "weak_components": 2,
+    "weak_largest": 6299,
+    "weak_singletons": 0,
+    "zero_in_degree": 80,
+    "zero_out_degree": 3836
+   },
+   "transform": null
+  },
+  "p2p-Gnutella08-scc": {
+   "graph_bytes": 74570,
+   "graph_sha256": "f78985576f0f66b2f0a63df973e35e6555928e66fd050910035d9d700314e06c",
+   "role": "sensitivity: strongly connected variant of the Gnutella snapshot",
+   "source": "p2p-Gnutella08",
+   "stats": {
+    "arcs": 9313,
+    "bfs_arcs": 9313,
+    "directed": true,
+    "nodes": 2068,
+    "reciprocal_arc_fraction": 0.0,
+    "strong_components": 1,
+    "strong_largest": 2068,
+    "strong_singletons": 0,
+    "weak_components": 1,
+    "weak_largest": 2068,
+    "weak_singletons": 0,
+    "zero_in_degree": 0,
+    "zero_out_degree": 0
+   },
+   "transform": {
+    "connection": "strong",
+    "kind": "largest_component"
+   }
+  },
+  "roadNet-PA-bfs5000": {
+   "graph_bytes": 57659,
+   "graph_sha256": "95cd44626054d340691828d3247b473b940ef0d7996e4da9a697a481ea0fb301",
+   "role": "undirected sparse planar-like graph with a large diameter: a derived 5,000-node BFS ball of the Pennsylvania road network (not the full network)",
+   "source": "roadNet-PA",
+   "stats": {
+    "bfs_arcs": 14398,
+    "directed": false,
+    "edges": 7199,
+    "isolated_nodes": 0,
+    "nodes": 5000,
+    "weak_components": 1,
+    "weak_largest": 5000,
+    "weak_singletons": 0
+   },
+   "transform": {
+    "kind": "bfs_ball",
+    "size": 5000
+   }
+  },
+  "soc-sign-bitcoinotc": {
+   "graph_bytes": 284803,
+   "graph_sha256": "9956522855210dde94649647ea5e01734f1265411ffde71a951f5bf921e27610",
+   "role": "directed trust network (signs and ratings discarded, repeated ratings merged), many zero-in-degree raters",
+   "source": "soc-sign-bitcoinotc",
+   "stats": {
+    "arcs": 35592,
+    "bfs_arcs": 35592,
+    "directed": true,
+    "nodes": 5881,
+    "reciprocal_arc_fraction": 0.7923128792987189,
+    "strong_components": 1144,
+    "strong_largest": 4709,
+    "strong_singletons": 1121,
+    "weak_components": 4,
+    "weak_largest": 5875,
+    "weak_singletons": 0,
+    "zero_in_degree": 23,
+    "zero_out_degree": 1067
+   },
+   "transform": null
+  },
+  "wiki-Vote": {
+   "graph_bytes": 829580,
+   "graph_sha256": "e24a68765f65b468708318156a84bec811e872a040f29696c38c27b27d71c53e",
+   "role": "directed vote network, heavy-tailed in-degree (large leaves with zero in-degree), 103k arcs",
+   "source": "wiki-Vote",
+   "stats": {
+    "arcs": 103689,
+    "bfs_arcs": 103689,
+    "directed": true,
+    "nodes": 7115,
+    "reciprocal_arc_fraction": 0.0564572905515532,
+    "strong_components": 5816,
+    "strong_largest": 1300,
+    "strong_singletons": 5815,
+    "weak_components": 24,
+    "weak_largest": 7066,
+    "weak_singletons": 0,
+    "zero_in_degree": 4734,
+    "zero_out_degree": 1005
+   },
+   "transform": null
+  }
+ },
+ "preprocessing_version": "fcg-public-prep-1",
+ "sources": {
+  "ca-GrQc": {
+   "citations": [
+    "Leskovec, Kleinberg, Faloutsos. ACM TKDD 1(1), 2007"
+   ],
+   "directed": false,
+   "edge_list_rows": 28980,
+   "file": "ca-GrQc.txt.gz",
+   "first_seen_unverified": true,
+   "http": {
+    "content-length": "109261",
+    "etag": "\"2aa0665-1aacd-479c8a2683100\"",
+    "last-modified": "Thu, 03 Dec 2009 01:08:52 GMT"
+   },
+   "original": {
+    "distinct_node_ids": 5242,
+    "rows": 28980,
+    "self_loops": 12
+   },
+   "page": "https://snap.stanford.edu/data/ca-GrQc.html",
+   "preprocessed": {
+    "bfs_arcs": 28968,
+    "directed": false,
+    "edges": 14484,
+    "isolated_nodes": 1,
+    "nodes": 5242,
+    "weak_components": 355,
+    "weak_largest": 4158,
+    "weak_singletons": 1
+   },
+   "preprocessed_graph_sha256": "3c0420caf5633c0001a66ca867d37d1f125216c08eb24ad3468508c2ca89d324",
+   "preprocessing_version": "fcg-public-prep-1",
+   "raw_bytes": 109261,
+   "raw_sha256": "a254442cdf5d684712578b630c2e0d7543518ab154ef2341cabb607572ce7230",
+   "removed": {
+    "duplicate_rows_removed": 14484,
+    "self_loop_rows_removed": 12
+   },
+   "retrieved_utc": "2026-11-08T12:02:29Z",
+   "snap_reported": {
+    "edges": 14496,
+    "nodes": 5242,
+    "scc": 4158,
+    "wcc": 4158
+   },
+   "terms": {
+    "access": "anonymous HTTPS download, no registration",
+    "checked": "2026-11-08",
+    "general_snap_statement": "https://snap.stanford.edu/data/ asks users to cite the dataset sources and SNAP (Leskovec and Krevl, SNAP Datasets, 2014); no licence text is published there",
+    "redistribution": "unspecified: raw and preprocessed files are not committed, only counts and checksums",
+    "snap_page_license_statement": "none: the dataset page states no licence or terms of use"
+   },
+   "url": "https://snap.stanford.edu/data/ca-GrQc.txt.gz"
+  },
+  "ego-Facebook": {
+   "citations": [
+    "McAuley, Leskovec. Learning to Discover Social Circles in Ego Networks. NIPS 2012"
+   ],
+   "directed": false,
+   "edge_list_rows": 88234,
+   "file": "facebook_combined.txt.gz",
+   "first_seen_unverified": true,
+   "http": {
+    "content-length": "218576",
+    "etag": "\"2aa065c-355d0-4e19916773680\"",
+    "last-modified": "Tue, 16 Jul 2013 04:05:30 GMT"
+   },
+   "original": {
+    "distinct_node_ids": 4039,
+    "rows": 88234,
+    "self_loops": 0
+   },
+   "page": "https://snap.stanford.edu/data/ego-Facebook.html",
+   "preprocessed": {
+    "bfs_arcs": 176468,
+    "directed": false,
+    "edges": 88234,
+    "isolated_nodes": 0,
+    "nodes": 4039,
+    "weak_components": 1,
+    "weak_largest": 4039,
+    "weak_singletons": 0
+   },
+   "preprocessed_graph_sha256": "91bdbd16ea76358e80fdb2535d8e91731ec37f9e8fc1fdc32eb463fc233c6ad2",
+   "preprocessing_version": "fcg-public-prep-1",
+   "raw_bytes": 218576,
+   "raw_sha256": "125e84db872eeba443d270c70315c256b0af43a502fcfe51f50621166ad035d7",
+   "removed": {
+    "duplicate_rows_removed": 0,
+    "self_loop_rows_removed": 0
+   },
+   "retrieved_utc": "2026-11-08T12:02:43Z",
+   "snap_reported": {
+    "edges": 88234,
+    "nodes": 4039,
+    "scc": 4039,
+    "wcc": 4039
+   },
+   "terms": {
+    "access": "anonymous HTTPS download, no registration",
+    "checked": "2026-11-08",
+    "general_snap_statement": "https://snap.stanford.edu/data/ asks users to cite the dataset sources and SNAP (Leskovec and Krevl, SNAP Datasets, 2014); no licence text is published there",
+    "redistribution": "unspecified: raw and preprocessed files are not committed, only counts and checksums",
+    "snap_page_license_statement": "none: the dataset page states no licence or terms of use"
+   },
+   "url": "https://snap.stanford.edu/data/facebook_combined.txt.gz"
+  },
+  "email-Eu-core": {
+   "citations": [
+    "Yin, Benson, Leskovec, Gleich. Local Higher-order Graph Clustering. KDD 2017",
+    "Leskovec, Kleinberg, Faloutsos. Graph Evolution: Densification and Shrinking Diameters. ACM TKDD 1(1), 2007"
+   ],
+   "directed": true,
+   "edge_list_rows": 25571,
+   "file": "email-Eu-core.txt.gz",
+   "first_seen_unverified": true,
+   "http": {
+    "content-length": "79754",
+    "etag": "\"2aa822b-1378a-55140f57ed01b\"",
+    "last-modified": "Tue, 06 Jun 2017 01:58:42 GMT"
+   },
+   "original": {
+    "distinct_node_ids": 1005,
+    "rows": 25571,
+    "self_loops": 642
+   },
+   "page": "https://snap.stanford.edu/data/email-Eu-core.html",
+   "preprocessed": {
+    "arcs": 24929,
+    "bfs_arcs": 24929,
+    "directed": true,
+    "nodes": 1005,
+    "reciprocal_arc_fraction": 0.7112198644149385,
+    "strong_components": 203,
+    "strong_largest": 803,
+    "strong_singletons": 202,
+    "weak_components": 20,
+    "weak_largest": 986,
+    "weak_singletons": 19,
+    "zero_in_degree": 40,
+    "zero_out_degree": 181
+   },
+   "preprocessed_graph_sha256": "bb76dc603733021e0d8b6e97263f06587a9b7aceac22a0a9d476ad601a4c5143",
+   "preprocessing_version": "fcg-public-prep-1",
+   "raw_bytes": 79754,
+   "raw_sha256": "4b47acdb80197b085fe63c819c357ae488131ee904ed93d1b219a68b0f9e245f",
+   "removed": {
+    "duplicate_rows_removed": 0,
+    "self_loop_rows_removed": 642
+   },
+   "retrieved_utc": "2026-11-08T12:02:26Z",
+   "snap_reported": {
+    "edges": 25571,
+    "nodes": 1005,
+    "scc": 803,
+    "wcc": 986
+   },
+   "terms": {
+    "access": "anonymous HTTPS download, no registration",
+    "checked": "2026-11-08",
+    "general_snap_statement": "https://snap.stanford.edu/data/ asks users to cite the dataset sources and SNAP (Leskovec and Krevl, SNAP Datasets, 2014); no licence text is published there",
+    "redistribution": "unspecified: raw and preprocessed files are not committed, only counts and checksums",
+    "snap_page_license_statement": "none: the dataset page states no licence or terms of use"
+   },
+   "url": "https://snap.stanford.edu/data/email-Eu-core.txt.gz"
+  },
+  "p2p-Gnutella08": {
+   "citations": [
+    "Leskovec, Kleinberg, Faloutsos. ACM TKDD 1(1), 2007",
+    "Ripeanu, Foster, Iamnitchi. Mapping the Gnutella Network. IEEE Internet Computing, 2002"
+   ],
+   "directed": true,
+   "edge_list_rows": 20777,
+   "file": "p2p-Gnutella08.txt.gz",
+   "first_seen_unverified": true,
+   "http": {
+    "content-length": "63491",
+    "etag": "\"2aa06b1-f803-479c8a2e24300\"",
+    "last-modified": "Thu, 03 Dec 2009 01:09:00 GMT"
+   },
+   "original": {
+    "distinct_node_ids": 6301,
+    "rows": 20777,
+    "self_loops": 0
+   },
+   "page": "https://snap.stanford.edu/data/p2p-Gnutella08.html",
+   "preprocessed": {
+    "arcs": 20777,
+    "bfs_arcs": 20777,
+    "directed": true,
+    "nodes": 6301,
+    "reciprocal_arc_fraction": 0.0,
+    "strong_components": 4234,
+    "strong_largest": 2068,
+    "strong_singletons": 4233,
+    "weak_components": 2,
+    "weak_largest": 6299,
+    "weak_singletons": 0,
+    "zero_in_degree": 80,
+    "zero_out_degree": 3836
+   },
+   "preprocessed_graph_sha256": "90af2a5a133d5de48ea448e72ad385eac0455ab412afac1ccbbc137c35a0e3e7",
+   "preprocessing_version": "fcg-public-prep-1",
+   "raw_bytes": 63491,
+   "raw_sha256": "cb3019062be21e55b03f19a73e88edf34693bafb68ae581621cc7a037fa604a9",
+   "removed": {
+    "duplicate_rows_removed": 0,
+    "self_loop_rows_removed": 0
+   },
+   "retrieved_utc": "2026-11-08T12:02:31Z",
+   "snap_reported": {
+    "edges": 20777,
+    "nodes": 6301,
+    "scc": 2068,
+    "wcc": 6299
+   },
+   "terms": {
+    "access": "anonymous HTTPS download, no registration",
+    "checked": "2026-11-08",
+    "general_snap_statement": "https://snap.stanford.edu/data/ asks users to cite the dataset sources and SNAP (Leskovec and Krevl, SNAP Datasets, 2014); no licence text is published there",
+    "redistribution": "unspecified: raw and preprocessed files are not committed, only counts and checksums",
+    "snap_page_license_statement": "none: the dataset page states no licence or terms of use"
+   },
+   "url": "https://snap.stanford.edu/data/p2p-Gnutella08.txt.gz"
+  },
+  "roadNet-PA": {
+   "citations": [
+    "Leskovec, Lang, Dasgupta, Mahoney. Community Structure in Large Networks. Internet Mathematics 6(1), 2009"
+   ],
+   "directed": false,
+   "edge_list_rows": 3083796,
+   "file": "roadNet-PA.txt.gz",
+   "first_seen_unverified": true,
+   "http": {
+    "content-length": "9945340",
+    "etag": "\"2aa06c1-97c0fc-479c8a300c780\"",
+    "last-modified": "Thu, 03 Dec 2009 01:09:02 GMT"
+   },
+   "original": {
+    "distinct_node_ids": 1088092,
+    "rows": 3083796,
+    "self_loops": 0
+   },
+   "page": "https://snap.stanford.edu/data/roadNet-PA.html",
+   "preprocessed": {
+    "bfs_arcs": 3083796,
+    "directed": false,
+    "edges": 1541898,
+    "isolated_nodes": 0,
+    "nodes": 1088092,
+    "weak_components": 206,
+    "weak_largest": 1087562,
+    "weak_singletons": 0
+   },
+   "preprocessed_graph_sha256": "28ab8a728fa76924c14e861a3c7c581f53b3e41bee14b8276e44e361d2bb1643",
+   "preprocessing_version": "fcg-public-prep-1",
+   "raw_bytes": 9945340,
+   "raw_sha256": "450b8733635d887466a2b96b26411f6e62caf7006f8a264f59cf9b5d75cdf549",
+   "removed": {
+    "duplicate_rows_removed": 1541898,
+    "self_loop_rows_removed": 0
+   },
+   "retrieved_utc": "2026-11-08T12:02:59Z",
+   "snap_reported": {
+    "edges": 1541898,
+    "nodes": 1088092,
+    "scc": 1087562,
+    "wcc": 1087562
+   },
+   "terms": {
+    "access": "anonymous HTTPS download, no registration",
+    "checked": "2026-11-08",
+    "general_snap_statement": "https://snap.stanford.edu/data/ asks users to cite the dataset sources and SNAP (Leskovec and Krevl, SNAP Datasets, 2014); no licence text is published there",
+    "redistribution": "unspecified: raw and preprocessed files are not committed, only counts and checksums",
+    "snap_page_license_statement": "none: the dataset page states no licence or terms of use"
+   },
+   "url": "https://snap.stanford.edu/data/roadNet-PA.txt.gz"
+  },
+  "soc-sign-bitcoinotc": {
+   "citations": [
+    "Kumar, Spezzano, Subrahmanian, Faloutsos. Edge Weight Prediction in Weighted Signed Networks. ICDM 2016 (the page asks to cite it)"
+   ],
+   "directed": true,
+   "edge_list_rows": 35592,
+   "file": "soc-sign-bitcoinotc.csv.gz",
+   "first_seen_unverified": true,
+   "http": {
+    "content-length": "397258",
+    "etag": "\"2aa856d-60fca-55ad8a1c48540\"",
+    "last-modified": "Fri, 06 Oct 2017 03:42:37 GMT"
+   },
+   "original": {
+    "distinct_node_ids": 5881,
+    "rows": 35592,
+    "self_loops": 0
+   },
+   "page": "https://snap.stanford.edu/data/soc-sign-bitcoinotc.html",
+   "preprocessed": {
+    "arcs": 35592,
+    "bfs_arcs": 35592,
+    "directed": true,
+    "nodes": 5881,
+    "reciprocal_arc_fraction": 0.7923128792987189,
+    "strong_components": 1144,
+    "strong_largest": 4709,
+    "strong_singletons": 1121,
+    "weak_components": 4,
+    "weak_largest": 5875,
+    "weak_singletons": 0,
+    "zero_in_degree": 23,
+    "zero_out_degree": 1067
+   },
+   "preprocessed_graph_sha256": "9956522855210dde94649647ea5e01734f1265411ffde71a951f5bf921e27610",
+   "preprocessing_version": "fcg-public-prep-1",
+   "raw_bytes": 397258,
+   "raw_sha256": "6424ac981dad3a019f697fc1b9fcd85c19d8d9f039797758e9ffb6fea100c373",
+   "removed": {
+    "duplicate_rows_removed": 0,
+    "self_loop_rows_removed": 0
+   },
+   "retrieved_utc": "2026-11-08T12:02:39Z",
+   "snap_reported": {
+    "edges": 35592,
+    "nodes": 5881,
+    "scc": null,
+    "wcc": null
+   },
+   "terms": {
+    "access": "anonymous HTTPS download, no registration",
+    "checked": "2026-11-08",
+    "general_snap_statement": "https://snap.stanford.edu/data/ asks users to cite the dataset sources and SNAP (Leskovec and Krevl, SNAP Datasets, 2014); no licence text is published there",
+    "redistribution": "unspecified: raw and preprocessed files are not committed, only counts and checksums",
+    "snap_page_license_statement": "none: the dataset page states no licence or terms of use"
+   },
+   "url": "https://snap.stanford.edu/data/soc-sign-bitcoinotc.csv.gz"
+  },
+  "wiki-Vote": {
+   "citations": [
+    "Leskovec, Huttenlocher, Kleinberg. Signed Networks in Social Media. CHI 2010",
+    "Leskovec, Huttenlocher, Kleinberg. Predicting Positive and Negative Links in Online Social Networks. WWW 2010"
+   ],
+   "directed": true,
+   "edge_list_rows": 103689,
+   "file": "wiki-Vote.txt.gz",
+   "first_seen_unverified": true,
+   "http": {
+    "content-length": "290339",
+    "etag": "\"2aa070a-46e23-479c8a4d9cd40\"",
+    "last-modified": "Thu, 03 Dec 2009 01:09:33 GMT"
+   },
+   "original": {
+    "distinct_node_ids": 7115,
+    "rows": 103689,
+    "self_loops": 0
+   },
+   "page": "https://snap.stanford.edu/data/wiki-Vote.html",
+   "preprocessed": {
+    "arcs": 103689,
+    "bfs_arcs": 103689,
+    "directed": true,
+    "nodes": 7115,
+    "reciprocal_arc_fraction": 0.0564572905515532,
+    "strong_components": 5816,
+    "strong_largest": 1300,
+    "strong_singletons": 5815,
+    "weak_components": 24,
+    "weak_largest": 7066,
+    "weak_singletons": 0,
+    "zero_in_degree": 4734,
+    "zero_out_degree": 1005
+   },
+   "preprocessed_graph_sha256": "e24a68765f65b468708318156a84bec811e872a040f29696c38c27b27d71c53e",
+   "preprocessing_version": "fcg-public-prep-1",
+   "raw_bytes": 290339,
+   "raw_sha256": "7d3e53626e14b8b09fb3b396bece9d481ad606bd64ceab066349ff57d4ada7fc",
+   "removed": {
+    "duplicate_rows_removed": 0,
+    "self_loop_rows_removed": 0
+   },
+   "retrieved_utc": "2026-11-08T12:02:35Z",
+   "snap_reported": {
+    "edges": 103689,
+    "nodes": 7115,
+    "scc": 1300,
+    "wcc": 7066
+   },
+   "terms": {
+    "access": "anonymous HTTPS download, no registration",
+    "checked": "2026-11-08",
+    "general_snap_statement": "https://snap.stanford.edu/data/ asks users to cite the dataset sources and SNAP (Leskovec and Krevl, SNAP Datasets, 2014); no licence text is published there",
+    "redistribution": "unspecified: raw and preprocessed files are not committed, only counts and checksums",
+    "snap_page_license_statement": "none: the dataset page states no licence or terms of use"
+   },
+   "url": "https://snap.stanford.edu/data/wiki-Vote.txt.gz"
+  }
+ },
+ "terms": {
+  "access": "anonymous HTTPS download, no registration",
+  "checked": "2026-11-08",
+  "general_snap_statement": "https://snap.stanford.edu/data/ asks users to cite the dataset sources and SNAP (Leskovec and Krevl, SNAP Datasets, 2014); no licence text is published there",
+  "redistribution": "unspecified: raw and preprocessed files are not committed, only counts and checksums",
+  "snap_page_license_statement": "none: the dataset page states no licence or terms of use"
+ }
+}

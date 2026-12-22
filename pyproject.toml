@@ -1,0 +1,20 @@
+[project]
+name = "fuzzy-closeness-research"
+version = "0.1.0"
+description = "Research environment for quantifier-guided geometric centrality"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "filelock",
+    "networkx",
+    "scikit-learn",
+    "scipy",
+]
+
+[dependency-groups]
+dev = [
+    "pynauty>=2.8.8.1",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

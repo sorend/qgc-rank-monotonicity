@@ -1,0 +1,362 @@
+{
+ "class": "undirected_connected",
+ "mode": "expressivity",
+ "n_min": 2,
+ "n_max": 9,
+ "settings": [
+  {
+   "quantifier": {
+    "family": "power",
+    "p": "1"
+   },
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:1;g=harmonic"
+  },
+  {
+   "quantifier": {
+    "family": "power",
+    "p": "1"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/4"
+   },
+   "id": "Q=power:1;g=exp:1/4"
+  },
+  {
+   "quantifier": {
+    "family": "power",
+    "p": "1"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/2"
+   },
+   "id": "Q=power:1;g=exp:1/2"
+  },
+  {
+   "quantifier": {
+    "family": "power",
+    "p": "1"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "3/4"
+   },
+   "id": "Q=power:1;g=exp:3/4"
+  },
+  {
+   "quantifier": {
+    "family": "power",
+    "p": "2"
+   },
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:2;g=harmonic"
+  },
+  {
+   "quantifier": {
+    "family": "power",
+    "p": "2"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/4"
+   },
+   "id": "Q=power:2;g=exp:1/4"
+  },
+  {
+   "quantifier": {
+    "family": "power",
+    "p": "2"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/2"
+   },
+   "id": "Q=power:2;g=exp:1/2"
+  },
+  {
+   "quantifier": {
+    "family": "power",
+    "p": "2"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "3/4"
+   },
+   "id": "Q=power:2;g=exp:3/4"
+  },
+  {
+   "quantifier": {
+    "family": "power",
+    "p": "4"
+   },
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=power:4;g=harmonic"
+  },
+  {
+   "quantifier": {
+    "family": "power",
+    "p": "4"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/4"
+   },
+   "id": "Q=power:4;g=exp:1/4"
+  },
+  {
+   "quantifier": {
+    "family": "power",
+    "p": "4"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/2"
+   },
+   "id": "Q=power:4;g=exp:1/2"
+  },
+  {
+   "quantifier": {
+    "family": "power",
+    "p": "4"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "3/4"
+   },
+   "id": "Q=power:4;g=exp:3/4"
+  },
+  {
+   "quantifier": {
+    "family": "most",
+    "lo": "3/10",
+    "hi": "4/5"
+   },
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=most:3/10:4/5;g=harmonic"
+  },
+  {
+   "quantifier": {
+    "family": "most",
+    "lo": "3/10",
+    "hi": "4/5"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/4"
+   },
+   "id": "Q=most:3/10:4/5;g=exp:1/4"
+  },
+  {
+   "quantifier": {
+    "family": "most",
+    "lo": "3/10",
+    "hi": "4/5"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/2"
+   },
+   "id": "Q=most:3/10:4/5;g=exp:1/2"
+  },
+  {
+   "quantifier": {
+    "family": "most",
+    "lo": "3/10",
+    "hi": "4/5"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "3/4"
+   },
+   "id": "Q=most:3/10:4/5;g=exp:3/4"
+  },
+  {
+   "quantifier": {
+    "family": "ramp",
+    "threshold": "3/10"
+   },
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=ramp:3/10;g=harmonic"
+  },
+  {
+   "quantifier": {
+    "family": "ramp",
+    "threshold": "3/10"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/4"
+   },
+   "id": "Q=ramp:3/10;g=exp:1/4"
+  },
+  {
+   "quantifier": {
+    "family": "ramp",
+    "threshold": "3/10"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/2"
+   },
+   "id": "Q=ramp:3/10;g=exp:1/2"
+  },
+  {
+   "quantifier": {
+    "family": "ramp",
+    "threshold": "3/10"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "3/4"
+   },
+   "id": "Q=ramp:3/10;g=exp:3/4"
+  },
+  {
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/4"
+   },
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=step:1/4;g=harmonic"
+  },
+  {
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/4"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/4"
+   },
+   "id": "Q=step:1/4;g=exp:1/4"
+  },
+  {
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/4"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/2"
+   },
+   "id": "Q=step:1/4;g=exp:1/2"
+  },
+  {
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/4"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "3/4"
+   },
+   "id": "Q=step:1/4;g=exp:3/4"
+  },
+  {
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/2"
+   },
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=step:1/2;g=harmonic"
+  },
+  {
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/2"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/4"
+   },
+   "id": "Q=step:1/2;g=exp:1/4"
+  },
+  {
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/2"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/2"
+   },
+   "id": "Q=step:1/2;g=exp:1/2"
+  },
+  {
+   "quantifier": {
+    "family": "step",
+    "threshold": "1/2"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "3/4"
+   },
+   "id": "Q=step:1/2;g=exp:3/4"
+  },
+  {
+   "quantifier": {
+    "family": "step",
+    "threshold": "3/4"
+   },
+   "discount": {
+    "family": "harmonic"
+   },
+   "id": "Q=step:3/4;g=harmonic"
+  },
+  {
+   "quantifier": {
+    "family": "step",
+    "threshold": "3/4"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/4"
+   },
+   "id": "Q=step:3/4;g=exp:1/4"
+  },
+  {
+   "quantifier": {
+    "family": "step",
+    "threshold": "3/4"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "1/2"
+   },
+   "id": "Q=step:3/4;g=exp:1/2"
+  },
+  {
+   "quantifier": {
+    "family": "step",
+    "threshold": "3/4"
+   },
+   "discount": {
+    "family": "exponential",
+    "delta": "3/4"
+   },
+   "id": "Q=step:3/4;g=exp:3/4"
+  }
+ ],
+ "shards": {
+  "default": 1,
+  "8": 4,
+  "9": 64
+ },
+ "max_witnesses": 10
+}
