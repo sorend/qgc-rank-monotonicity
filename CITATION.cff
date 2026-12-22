@@ -11,7 +11,7 @@ authors:
     email: soren@hamisoke.com
   - family-names: Sreedevi
     given-names: E.
-    affiliation: "Department of Computer Applications, SV College of Engineering, Tirupati, India"
+    affiliation: "Department of Computer Applications, Sri Venkateswara College of Engineering, Tirupati, India"
 repository-code: "https://github.com/sorend/qgc-rank-monotonicity"
 license: MIT
 keywords:
